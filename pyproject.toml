@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "realmonitoring"
+version = "0.1.0"
+description = "Runnable reference project for real-time fraud monitoring in finance"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "Realmonitoring" }]
+dependencies = [
+	"fastapi==0.115.0",
+	"uvicorn==0.30.6",
+	"kafka-python==2.0.2",
+	"httpx==0.28.1",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+addopts = "-q"
